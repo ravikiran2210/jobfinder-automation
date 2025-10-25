@@ -3,7 +3,7 @@ name: Daily Job Scraper
 on:
   schedule:
     # Runs daily at 9:30 AM UTC (3:00 PM IST)
-    - cron: '30 9 * * *'
+    - cron: '15 9 * * *'
   workflow_dispatch:  # Allows manual trigger from Actions tab
 
 jobs:
