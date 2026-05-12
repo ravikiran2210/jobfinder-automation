@@ -28,9 +28,9 @@ from selenium.webdriver.support import expected_conditions as EC
 from webdriver_manager.chrome import ChromeDriverManager
 
 YOUR_NAME = "Bathina Ravi kiran"
-YOUR_EMAIL = os.environ["SENDER_EMAIL"]
-YOUR_EMAIL_PASSWORD = os.environ["SENDER_PASSWORD"]
-SEND_TO = [addr.strip() for addr in os.environ["RECIPIENT_EMAILS"].split(",")]
+YOUR_EMAIL = os.environ["EMAIL_USER"]
+YOUR_EMAIL_PASSWORD = os.environ["EMAIL_PASSWORD"]
+SEND_TO = [addr.strip() for addr in os.environ["SEND_TO"].split(",")]
 
 job_roles = [
     "Software Engineer",
