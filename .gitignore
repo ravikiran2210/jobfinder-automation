@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+.env
+seen_jobs.json
