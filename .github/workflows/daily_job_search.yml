@@ -1,0 +1,77 @@
+name: Daily Automated Job Search (9 AM IST)
+
+on:
+  schedule:
+    # 9:00 AM IST = 03:30 AM UTC every day
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+    inputs:
+      recipient_email:
+        description: 'Optional override recipient email (defaults to SEND_TO secret)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  daily-job-search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Set up Google Chrome for Headless Portal Scraping
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Restore Persistent SQLite Job Cache
+        uses: actions/cache@v4
+        with:
+          path: data/job_search.db
+          key: job-search-db-${{ github.run_id }}
+          restore-keys: |
+            job-search-db-
+
+      - name: Run Daily Job Search & Send Email Digest
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          SEND_TO: ${{ inputs.recipient_email != '' && inputs.recipient_email || secrets.SEND_TO }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: |
+          python main.py
+
+      - name: Upload Daily Reports (.xlsx, .csv, .md, .html) as Workflow Artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-job-reports-${{ github.run_number }}
+          path: reports/
+          retention-days: 30
+
+      - name: Persist Deduplication State Across Daily Runs
+        if: success()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -f data/seen_jobs_state.json ]; then
+            git add data/seen_jobs_state.json
+            if ! git diff --cached --quiet; then
+              git commit -m "chore(state): update seen jobs deduplication state [skip ci]"
+              git pull --rebase origin "${GITHUB_REF_NAME}" || true
+              git push origin "HEAD:${GITHUB_REF_NAME}"
+            fi
+          fi

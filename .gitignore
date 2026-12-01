@@ -1,4 +1,13 @@
+# Virtual environments & bytecode
 venv/
+.venv/
 __pycache__/
+*.py[cod]
+
+# Secrets (never commit credentials)
 .env
+
+# Local binary SQLite DB (JSON mirror `data/seen_jobs_state.json` IS tracked for GitHub Actions dedup)
+data/job_search.db
+data/job_search.db-journal
 seen_jobs.json
