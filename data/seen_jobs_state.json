@@ -1,7 +1,345 @@
 {
-  "updated_at_utc": "2026-12-01T19:11:57.074398+00:00",
-  "total_tracked": 18,
+  "updated_at_utc": "2026-12-03T02:48:15.988186+00:00",
+  "total_tracked": 44,
   "seen_jobs": [
+    {
+      "uid": "7_eleven_global_solution_70e62c1da2cd3cbc",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-ii-at-7-eleven-global-solution-center-%E2%80%93-india-4495173874",
+      "title": "AI Engineer II",
+      "company": "7-Eleven Global Solution Center \u2013 India",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "accenture_in_e8e033f37d0cc2e5",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4495180476",
+      "title": "AI / ML Engineer",
+      "company": "Accenture in India",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "amplelogic_46019c7252490f46",
+      "canonical_url": "https://www.naukri.com/job-listings-applied-ai-llm-engineer-amplelogic-hyderabad-1-to-3-years-261126502730",
+      "title": "Applied AI/LLM Engineer",
+      "company": "Amplelogic",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-11-27T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "applied_systems_18388efabfd52b3b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-software-engineer-at-applied-systems-4480496693",
+      "title": "AI/Software Engineer",
+      "company": "Applied Systems",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "avontix_fe4d88e3a23bc28f",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-avontix-hyderabad-1-to-3-years-021226501621",
+      "title": "AI Engineer",
+      "company": "Avontix",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 60.9,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "bounteous_1eabd285062cc56d",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-llm-rag-bounteous-bengaluru-1-to-3-years-021226016376",
+      "title": "Python Developer (LLM+RAG)",
+      "company": "Bounteous",
+      "location": "Bangalore",
+      "work_mode": "Hybrid",
+      "source": "Naukri",
+      "match_percentage": 96.5,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "cornerstone_9ea5b63a2986d861",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-cornerstone-ondemand-enterprise-indiaprivate-limited-pune-1-to-2-years-031126913591",
+      "title": "AI Engineer",
+      "company": "Cornerstone",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-01T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "digisailor_84993c0c106f3993",
+      "canonical_url": "https://www.naukri.com/job-listings-computer-vision-engineer-digisailor-remote-1-to-3-years-021226500794",
+      "title": "Computer Vision Engineer",
+      "company": "Digisailor",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "empower_42b9dd79a119c49e",
+      "canonical_url": "https://in.linkedin.com/jobs/view/engineer-ai-ml-at-empower-india-4484644973",
+      "title": "Engineer AI/ML",
+      "company": "Empower India",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "htc_global_services_f14fef074e261b16",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-%E2%80%93-web-development-%2B-agentic-ai-development-at-htc-global-services-4489668236",
+      "title": "Python Developer \u2013 Web development + Agentic AI Development",
+      "company": "HTC Global Services",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "infosys_490be2196a8f0377",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-application-engineer-at-infosys-4472313103",
+      "title": "AI Application Engineer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "infosys_a651c329cf02440b",
+      "canonical_url": "https://www.naukri.com/job-listings-python-ml-genai-professional-infosys-limited-bengaluru-1-to-3-years-271026916799",
+      "title": "Python ML /GenAI Professional",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 87.4,
+      "posted_at": "2026-11-27T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "infosys_eeb95443608f72f5",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-engineer-infosys-limited-bengaluru-1-to-3-years-231026919413",
+      "title": "AI ML Engineer",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 78.0,
+      "posted_at": "2026-11-27T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "infosys_f51ab295bfcb488b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-infosys-4495350038",
+      "title": "AI/ML Engineer",
+      "company": "Infosys",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-11-27T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "knowledgesprint_8f4e30fa322519d2",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-genai-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-261126503101",
+      "title": "Python Developer (GenAI)",
+      "company": "Knowledgesprint Technologies",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 88.4,
+      "posted_at": "2026-11-27T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "knowledgesprint_ae5e5f960cfc21b6",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226502270",
+      "title": "Python Developer",
+      "company": "Knowledgesprint Technologies",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 98.8,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "lamynaals_d3ff945009d47ac8",
+      "canonical_url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-lamynaals-technologies-ambattur-0-to-1-years-021226050617",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Lamynaals Technologies",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.3,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "luxoft_589d7cab38698f1b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/junior-ai-engineer-at-luxoft-4497643567",
+      "title": "Junior AI Engineer",
+      "company": "Luxoft",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "nationsbenefits_fc6eec3d0e3dcda7",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-nationsbenefits-india-4497606581",
+      "title": "AI/ML Engineer",
+      "company": "NationsBenefits India",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "nielsen_f893be52a07838f7",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-data-scientist-i-nielsen-sports-bengaluru-0-to-3-years-011226501896",
+      "title": "AI / ML Data Scientist I",
+      "company": "Nielsen",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.2,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "optum_53516ea885f09999",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-or-ml-engineer-at-optum-india-4497290458",
+      "title": "AI or ML Engineer",
+      "company": "Optum India",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "optum_985f31ba1332ebe5",
+      "canonical_url": "https://in.linkedin.com/jobs/view/associate-ai-ml-engineer-at-optum-india-4497623716",
+      "title": "Associate AI/ML Engineer",
+      "company": "Optum India",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "publicis_sapient_e9752f250ad4a6a4",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-publicis-sapient-4475772138",
+      "title": "AI/ML Engineer",
+      "company": "Publicis Sapient",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "sailotech_09d859b8ca92c63f",
+      "canonical_url": "https://www.naukri.com/job-listings-odoo-python-developer-sailotech-hyderabad-0-to-3-years-021226023451",
+      "title": "Odoo Python Developer",
+      "company": "Sailotech",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-02T02:47:40.432945+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "sii_poland_e45cddab0171fc36",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-f-m-x-at-sii-poland-4497615875",
+      "title": "AI/ML Engineer (f/m/x)",
+      "company": "Sii Poland",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
+    {
+      "uid": "talastra_hr_consultants_0810a4ca0abd1b8f",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-developer-at-talastra-hr-consultants-private-limited-4497626514",
+      "title": "AI Developer",
+      "company": "TalAstra HR Consultants Private Limited",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-03",
+      "last_seen_date": "2026-12-03"
+    },
     {
       "uid": "accenture_in_168dc78cafd49713",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4487558472",
@@ -26,7 +364,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-11-27T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "elgebra_2a4d1e728e1c7a88",
@@ -104,7 +442,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-11-29T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "litmus7_5c9f568854cce83d",
@@ -117,7 +455,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "nuplay_ai_ecc4418bb476dc5b",
@@ -143,7 +481,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "recruitbots_ai_3e82fe98c5bdc900",
@@ -156,7 +494,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "rylestate_ff0d36458fa91576",
@@ -208,7 +546,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-03"
     },
     {
       "uid": "ust_0f3f9103424439cb",
