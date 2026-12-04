@@ -1,7 +1,137 @@
 {
-  "updated_at_utc": "2026-12-03T02:48:15.988186+00:00",
-  "total_tracked": 44,
+  "updated_at_utc": "2026-12-04T04:39:09.421351+00:00",
+  "total_tracked": 54,
   "seen_jobs": [
+    {
+      "uid": "accenture_in_d9b9f9f9135a615f",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4488895234",
+      "title": "AI / ML Engineer",
+      "company": "Accenture in India",
+      "location": "Remote (Navi Mumbai, Maharashtra, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-02T00:00:00+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "accufy_4a2609f3e2912dab",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-accufy-hyderabad-0-to-2-years-031226500723",
+      "title": "Python Developer",
+      "company": "Accufy",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-03T04:38:25.205871+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "creospan_442da4d5bcc87229",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-creospan-inc-4497192571",
+      "title": "AI Engineer",
+      "company": "Creospan Inc.",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "filings_edc1bce47c72ec58",
+      "canonical_url": "https://www.naukri.com/job-listings-python-full-stack-developer-django-india-filings-pvt-ltd-chennai-1-to-3-years-031226025959",
+      "title": "Python Full Stack Developer (Django)",
+      "company": "India Filings Pvt Ltd",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 85.5,
+      "posted_at": "2026-12-03T04:38:25.205871+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "ltimindtree_cb0f0839c33c1aba",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ltm-genai-developer-python-llm-at-ltimindtree-4497374036",
+      "title": "LTM - GenAI Developer - Python/LLM",
+      "company": "LTIMindtree",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 98.8,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "nextpower_e3c2bb86f2039c65",
+      "canonical_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-nextpower-4481100766",
+      "title": "Applied AI Engineer",
+      "company": "Nextpower",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "predictive_research_llp_15f9ee57076a0e48",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-engineer-freshers-experienced-walk-in-bangalore-dec-10th-predictive-research-llp-siruguppa-bengaluru-0-to-2-years-031226020183",
+      "title": "Walk-in || AI/ML Engineer:Freshers & Experienced | Walk-In | Bangalore | Dec 10th",
+      "company": "Predictive Research Llp",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 93.7,
+      "posted_at": "2026-12-03T04:38:25.205871+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "sarvam_ai_3de61bb8027c3891",
+      "canonical_url": "https://jobs.ashbyhq.com/sarvam/f46a00ea-a25b-478d-92b9-7a2deb129f5b",
+      "title": "Backend Engineer - API Team",
+      "company": "Sarvam AI",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Company Career (Sarvam AI / Ashby)",
+      "match_percentage": 78.7,
+      "posted_at": "2026-12-03T11:39:16.950000+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "umanist_na_8b1589bfa7364cd8",
+      "canonical_url": "https://in.linkedin.com/jobs/view/applied-ai-engineer-at-umanist-na-4497118609",
+      "title": "Applied AI Engineer",
+      "company": "Umanist NA",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
+    {
+      "uid": "virtu_tech_4b9bdf11899ee994",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-intern-virtu-tech-solutions-pvt-ltd-hyderabad-0-to-1-years-031226505151",
+      "title": "AI/ML Intern",
+      "company": "Virtu Tech Solutions",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 93.7,
+      "posted_at": "2026-12-03T04:38:25.205871+00:00",
+      "first_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-04"
+    },
     {
       "uid": "7_eleven_global_solution_70e62c1da2cd3cbc",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-ii-at-7-eleven-global-solution-center-%E2%80%93-india-4495173874",
@@ -65,7 +195,7 @@
       "match_percentage": 60.9,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "bounteous_1eabd285062cc56d",
@@ -78,7 +208,7 @@
       "match_percentage": 96.5,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "cornerstone_9ea5b63a2986d861",
@@ -91,7 +221,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-01T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "digisailor_84993c0c106f3993",
@@ -208,7 +338,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -260,7 +390,7 @@
       "match_percentage": 95.2,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "optum_53516ea885f09999",
@@ -312,7 +442,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "sii_poland_e45cddab0171fc36",
@@ -338,7 +468,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "accenture_in_168dc78cafd49713",
@@ -442,7 +572,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-11-29T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "litmus7_5c9f568854cce83d",
@@ -455,7 +585,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "nuplay_ai_ecc4418bb476dc5b",
@@ -481,7 +611,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "recruitbots_ai_3e82fe98c5bdc900",
@@ -546,7 +676,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-04"
     },
     {
       "uid": "ust_0f3f9103424439cb",
