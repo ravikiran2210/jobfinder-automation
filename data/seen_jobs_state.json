@@ -1,7 +1,124 @@
 {
-  "updated_at_utc": "2026-12-04T04:39:09.421351+00:00",
-  "total_tracked": 54,
+  "updated_at_utc": "2026-12-05T12:21:06.833629+00:00",
+  "total_tracked": 63,
   "seen_jobs": [
+    {
+      "uid": "bottomline_4376ff534fa23891",
+      "canonical_url": "https://in.linkedin.com/jobs/view/forward-deployed-ai-engineer-at-bottomline-4482453929",
+      "title": "Forward-Deployed AI Engineer",
+      "company": "Bottomline",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "careersnest_0afa323358b35c66",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-careersnest-4497512539",
+      "title": "AI/ML Engineer",
+      "company": "CareersNest",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "ett_careermove_48ffb524e5c56f07",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ml-engineer-retail-cpg-domain-at-ett-careermove-4489868309",
+      "title": "ML Engineer (retail,cpg domain)",
+      "company": "ETT CareerMove",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "grhombus_f1bd592f73f27aa6",
+      "canonical_url": "https://www.naukri.com/job-listings-fresher-ai-engineer-grhombus-technologies-warangal-hyderabad-nizamabad-0-to-2-years-041226504524",
+      "title": "Fresher AI Engineer",
+      "company": "Grhombus Technologies",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-04T12:20:28.549985+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "shuru_25860466579430ad",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-shuru-4498551021",
+      "title": "AI Engineer",
+      "company": "Shuru",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "texas_instruments_4051fca6c48d1413",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-engineer-texas-instruments-india-ltd-hyderabad-0-to-1-years-031226504534",
+      "title": "AI/ML Engineer",
+      "company": "Texas Instruments",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 76.5,
+      "posted_at": "2026-12-03T12:20:28.549985+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "texas_instruments_7f0c1839a75a340d",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-engineer-texas-instruments-india-ltd-bengaluru-0-to-1-years-041226500628",
+      "title": "AI/ML Engineer",
+      "company": "Texas Instruments",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 76.5,
+      "posted_at": "2026-12-04T12:20:28.549985+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "threatxintel_bc164067fa2287b8",
+      "canonical_url": "https://in.linkedin.com/jobs/view/gen-ai-engineer-at-threatxintel-4497719938",
+      "title": "Gen AI Engineer",
+      "company": "ThreatXIntel",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
+    {
+      "uid": "vrize_cd4e58ef85259392",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-apprentice-vrize-bengaluru-0-to-0-years-041226021876",
+      "title": "AI Engineer - Apprentice",
+      "company": "Vrize",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-04T12:20:28.549985+00:00",
+      "first_seen_date": "2026-12-05",
+      "last_seen_date": "2026-12-05"
+    },
     {
       "uid": "accenture_in_d9b9f9f9135a615f",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4488895234",
@@ -13,7 +130,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -39,7 +156,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-03T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "filings_edc1bce47c72ec58",
@@ -65,7 +182,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "nextpower_e3c2bb86f2039c65",
@@ -78,7 +195,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-03T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "predictive_research_llp_15f9ee57076a0e48",
@@ -104,7 +221,7 @@
       "match_percentage": 78.7,
       "posted_at": "2026-12-03T11:39:16.950000+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "umanist_na_8b1589bfa7364cd8",
@@ -429,7 +546,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "sailotech_09d859b8ca92c63f",
@@ -455,7 +572,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "talastra_hr_consultants_0810a4ca0abd1b8f",
@@ -468,7 +585,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "accenture_in_168dc78cafd49713",
@@ -572,7 +689,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-11-29T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "litmus7_5c9f568854cce83d",
@@ -676,7 +793,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "ust_0f3f9103424439cb",
@@ -689,7 +806,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-25T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-05"
     },
     {
       "uid": "ust_b9bc785b63d9f78b",
