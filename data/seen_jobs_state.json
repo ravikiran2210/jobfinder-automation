@@ -1,7 +1,98 @@
 {
-  "updated_at_utc": "2026-12-05T12:21:06.833629+00:00",
-  "total_tracked": 63,
+  "updated_at_utc": "2026-12-06T12:18:48.498855+00:00",
+  "total_tracked": 70,
   "seen_jobs": [
+    {
+      "uid": "dhl_09c988fdbee206ae",
+      "canonical_url": "https://in.linkedin.com/jobs/view/software-engineer-ai-at-dhl-4498962381",
+      "title": "Software Engineer ( AI)",
+      "company": "DHL",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "exl_86074a0bce17f409",
+      "canonical_url": "https://in.linkedin.com/jobs/view/genai-engineer-at-exl-4446743061",
+      "title": "GenAI Engineer",
+      "company": "EXL",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "flexiple_ac687c2188a82d38",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-flexiple-4498947800",
+      "title": "AI/ML Engineer",
+      "company": "Flexiple",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "honhr_2e5417c8d0602e2b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-in-chennai-delhi-kolkata-mumbai-bangalore-at-honhr-4498943292",
+      "title": "AI Engineer in Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "company": "HONHR",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "potpie_ai_db7cac41bef56093",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ml-engineer-at-potpie-ai-4498959814",
+      "title": "ML Engineer",
+      "company": "Potpie AI",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "seeburger_6367e93cfbba593c",
+      "canonical_url": "https://in.linkedin.com/jobs/view/software-developer-ai-orchestration-all-genders-chennai-at-seeburger-4453452571",
+      "title": "Software Developer - AI Orchestration (all genders) - Chennai",
+      "company": "SEEBURGER",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-05T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
+    {
+      "uid": "sutra_ai_f422d6eb25031faa",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-sutra-ai-4476844140",
+      "title": "AI Engineer",
+      "company": "Sutra.AI",
+      "location": "Remote (Greater Delhi Area)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-06",
+      "last_seen_date": "2026-12-06"
+    },
     {
       "uid": "bottomline_4376ff534fa23891",
       "canonical_url": "https://in.linkedin.com/jobs/view/forward-deployed-ai-engineer-at-bottomline-4482453929",
@@ -26,7 +117,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "ett_careermove_48ffb524e5c56f07",
@@ -52,7 +143,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "shuru_25860466579430ad",
@@ -65,7 +156,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "texas_instruments_4051fca6c48d1413",
@@ -91,7 +182,7 @@
       "match_percentage": 76.5,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "threatxintel_bc164067fa2287b8",
@@ -117,7 +208,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "accenture_in_d9b9f9f9135a615f",
@@ -156,7 +247,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-03T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "filings_edc1bce47c72ec58",
@@ -182,7 +273,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "nextpower_e3c2bb86f2039c65",
@@ -195,7 +286,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-03T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "predictive_research_llp_15f9ee57076a0e48",
@@ -221,7 +312,7 @@
       "match_percentage": 78.7,
       "posted_at": "2026-12-03T11:39:16.950000+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "umanist_na_8b1589bfa7364cd8",
@@ -273,7 +364,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-03"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "amplelogic_46019c7252490f46",
@@ -585,7 +676,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "accenture_in_168dc78cafd49713",
@@ -702,7 +793,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "nuplay_ai_ecc4418bb476dc5b",
@@ -793,7 +884,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-05"
+      "last_seen_date": "2026-12-06"
     },
     {
       "uid": "ust_0f3f9103424439cb",
