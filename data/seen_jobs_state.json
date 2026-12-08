@@ -1,7 +1,176 @@
 {
-  "updated_at_utc": "2026-12-07T13:56:27.324835+00:00",
-  "total_tracked": 89,
+  "updated_at_utc": "2026-12-08T14:43:53.176703+00:00",
+  "total_tracked": 102,
   "seen_jobs": [
+    {
+      "uid": "a_p_moller_maersk_0bca6aef5031baa2",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-genai-at-a-p-moller-maersk-4490609067",
+      "title": "AI/ML Engineer(GenAI)",
+      "company": "A.P. Moller - Maersk",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "capgemini_3144fa81db7caec7",
+      "canonical_url": "https://in.linkedin.com/jobs/view/fbs-ai-engineer-assoc-at-capgemini-4497435845",
+      "title": "FBS AI Engineer, Assoc",
+      "company": "Capgemini",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "capgemini_c89afd20ded05d5c",
+      "canonical_url": "https://in.linkedin.com/jobs/view/fbs-ai-engineer-assoc-at-capgemini-4497434915",
+      "title": "FBS AI Engineer, Assoc",
+      "company": "Capgemini",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "ditto_insurance_72d8f5d977691f97",
+      "canonical_url": "https://in.linkedin.com/jobs/view/backend-developer-python-and-django-at-ditto-insurance-4499854225",
+      "title": "Backend Developer (Python and Django)",
+      "company": "Ditto Insurance",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "eli_lilly_and_company_51268225806ceefd",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-agentic-software-engineer-at-eli-lilly-and-company-4496850478",
+      "title": "AI & Agentic Software Engineer",
+      "company": "Eli Lilly and Company",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "flexiple_014ac53e354e18a4",
+      "canonical_url": "https://in.linkedin.com/jobs/view/gen-ai-developer-at-flexiple-4499826713",
+      "title": "Gen AI Developer",
+      "company": "Flexiple",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "inventia_healthcare_d5ad9aed33d03ac9",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-developer-at-inventia-healthcare-limited-4499223108",
+      "title": "AI Developer",
+      "company": "Inventia Healthcare Limited",
+      "location": "Remote (Goregaon, Maharashtra, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "itc_infotech_4d708a57dbb56f88",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-ai-developer-at-itc-infotech-4499832068",
+      "title": "Python AI Developer",
+      "company": "ITC Infotech",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "latentbridge_ae0e52e72f34ad95",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-mcp-at-latentbridge-4499836455",
+      "title": "AI Engineer - MCP",
+      "company": "LatentBridge",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "people_prime_worldwide_a54c5eda908c2786",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-people-prime-worldwide-4499860403",
+      "title": "Python Developer",
+      "company": "People Prime Worldwide",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "saarthee_4870d96db35114d1",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-saarthee-4499853922",
+      "title": "Python Developer",
+      "company": "Saarthee",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "strategy_ebbe7921d47c42ba",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-i-at-strategy-4497418203",
+      "title": "AI Engineer I",
+      "company": "Strategy",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
+    {
+      "uid": "talentgigs_0e0723368ed60bc8",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-talentgigs-4496862740",
+      "title": "Python Developer",
+      "company": "Talentgigs",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08"
+    },
     {
       "uid": "exl_00d1dcfe87def397",
       "canonical_url": "https://in.linkedin.com/jobs/view/agentic-ai-engineers-with-claude-code-llm-skills1-at-exl-4446733164",
@@ -13,7 +182,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -26,7 +195,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "got_softwares_a247bdbb5f805970",
@@ -65,7 +234,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-06T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "honhr_6068e9162fa9e92c",
@@ -143,7 +312,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "okulr_techminds_c293bea32dc32bb7",
@@ -364,7 +533,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "ett_careermove_48ffb524e5c56f07",
@@ -390,7 +559,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "shuru_25860466579430ad",
@@ -403,7 +572,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "texas_instruments_4051fca6c48d1413",
@@ -429,7 +598,7 @@
       "match_percentage": 76.5,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "threatxintel_bc164067fa2287b8",
@@ -455,7 +624,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-06"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "accenture_in_d9b9f9f9135a615f",
@@ -468,7 +637,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -520,7 +689,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "nextpower_e3c2bb86f2039c65",
@@ -936,7 +1105,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-08"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
