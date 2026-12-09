@@ -1,7 +1,241 @@
 {
-  "updated_at_utc": "2026-12-08T14:43:53.176703+00:00",
-  "total_tracked": 102,
+  "updated_at_utc": "2026-12-09T17:06:49.751351+00:00",
+  "total_tracked": 120,
   "seen_jobs": [
+    {
+      "uid": "aabhyasa_4b2589d70737258b",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-ai-ml-aabhyasa-technologies-pvt-ltd-varanasi-bengaluru-1-to-3-years-081226502838",
+      "title": "Python Developer (AI/ML)",
+      "company": "Aabhyasa Technologies",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 99.0,
+      "posted_at": "2026-12-08T17:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "ada_a64e477a55eb6141",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-ada-4497517336",
+      "title": "Python Developer",
+      "company": "ADA",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 92.4,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "bajaj_finance_cbe47eb1aff25cc0",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-bajaj-finance-limited-pune-0-to-3-years-111126910244",
+      "title": "AI Engineer",
+      "company": "Bajaj Finance",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-09T14:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "ema_82b0a8f261c7a4d1",
+      "canonical_url": "https://in.linkedin.com/jobs/view/software-engineer-machine-learning-at-ema-4454663077",
+      "title": "Software Engineer, Machine Learning",
+      "company": "Ema",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "honhr_0886a914e6451fc0",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-in-mumbai-bangalore-chennai-delhi-kolkata-at-honhr-4498943292",
+      "title": "AI Engineer in Mumbai, Bangalore, Chennai, Delhi, Kolkata",
+      "company": "HONHR",
+      "location": "Remote (Chennai)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-06T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "honhr_a664f164be45abea",
+      "canonical_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-in-chennai-delhi-kolkata-bangalore-mumbai-at-honhr-4499208387",
+      "title": "Machine Learning Engineer in Chennai, Delhi, Kolkata, Bangalore, Mumbai",
+      "company": "HONHR",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "ignitefortune_tech_9b97863467d2093e",
+      "canonical_url": "https://www.naukri.com/job-listings-software-developer-java-with-python-knowledge-ignitefortune-tech-chennai-0-to-1-years-081226057874",
+      "title": "Software Developer Java with Python knowledge",
+      "company": "Ignitefortune Tech",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 95.7,
+      "posted_at": "2026-12-08T17:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "infosys_58271ed23d870b84",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-llm-engineer-at-infosys-4489075423",
+      "title": "AI / LLM Engineer",
+      "company": "Infosys",
+      "location": "Remote (Pune)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "infosys_eb5fca5c32861f58",
+      "canonical_url": "https://in.linkedin.com/jobs/view/daai-ai-ml-engineer-at-infosys-4489069715",
+      "title": "DAAI - AI/ML Engineer",
+      "company": "Infosys",
+      "location": "Remote (Noida, Uttar Pradesh, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-03T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "lakkshions_it_b76838786e22299c",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-intern-lakkshions-it-hyderabad-0-to-1-years-091226009787",
+      "title": "Walk-in || Python Developer Intern",
+      "company": "Lakkshions It",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 80.8,
+      "posted_at": "2026-12-09T14:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "mycareernet_167d28039db49c16",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-107121-at-mycareernet-4496446352",
+      "title": "AI/ML Engineer_107121",
+      "company": "MyCareernet",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-07T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "next_learn_db7df8334b1817bc",
+      "canonical_url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-next-learn-technologies-bengaluru-1-to-3-years-091226009488",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Next Learn Technologies",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-09T14:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "pavesoft_a1b8cec6fa34e128",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-agent-engineer-at-pavesoft-technologies-4497965021",
+      "title": "AI Agent Engineer",
+      "company": "Pavesoft Technologies",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "prodian_3f7c4eb77ac32d9f",
+      "canonical_url": "https://www.naukri.com/job-listings-graduate-engineer-trainee-software-ai-prodian-launchpad-2026-prodian-chennai-0-to-0-years-091226053911",
+      "title": "Graduate Engineer Trainee -Software & AI - Prodian LaunchPad 2026",
+      "company": "Prodian",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-09T14:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "talentgigs_a50e2c6484fa6846",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-talentgigs-4499087696",
+      "title": "Python Developer",
+      "company": "Talentgigs",
+      "location": "Remote (Chennai)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "viamagus_c6a123f79f2da334",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-viamagus-bengaluru-0-to-1-years-091226501043",
+      "title": "AI Engineer",
+      "company": "Viamagus",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 73.3,
+      "posted_at": "2026-12-09T14:06:06.317051+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "vui_live_055b05f2ae1ec175",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-vui-live-4499842252",
+      "title": "AI/ML Engineer",
+      "company": "VUI Live",
+      "location": "Remote (Gurugram, Haryana, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-08T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
+    {
+      "uid": "wissen_technology_3978651fe260a078",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-api-developer-at-wissen-technology-4498510651",
+      "title": "Python API Developer",
+      "company": "Wissen Technology",
+      "location": "Remote (Mumbai, Maharashtra, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-04T00:00:00+00:00",
+      "first_seen_date": "2026-12-09",
+      "last_seen_date": "2026-12-09"
+    },
     {
       "uid": "a_p_moller_maersk_0bca6aef5031baa2",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-genai-at-a-p-moller-maersk-4490609067",
@@ -13,7 +247,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "capgemini_3144fa81db7caec7",
@@ -182,7 +416,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -260,7 +494,7 @@
       "match_percentage": 84.2,
       "posted_at": "2026-12-04T13:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "knowledgesprint_12b4197a8d3a24f0",
@@ -273,7 +507,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "korvage_information_tech_aeee4d70be4a42c5",
@@ -312,7 +546,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "okulr_techminds_c293bea32dc32bb7",
@@ -325,7 +559,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "people_staffing_23451ddcfcd65714",
@@ -364,7 +598,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -377,7 +611,7 @@
       "match_percentage": 82.8,
       "posted_at": "2026-12-06T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "ust_2d56deb6e8281f56",
@@ -429,7 +663,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-06T00:00:00+00:00",
       "first_seen_date": "2026-12-06",
-      "last_seen_date": "2026-12-06"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "exl_86074a0bce17f409",
@@ -533,7 +767,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "ett_careermove_48ffb524e5c56f07",
@@ -559,7 +793,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "shuru_25860466579430ad",
@@ -598,7 +832,7 @@
       "match_percentage": 76.5,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "threatxintel_bc164067fa2287b8",
@@ -624,7 +858,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "accenture_in_d9b9f9f9135a615f",
@@ -676,7 +910,7 @@
       "match_percentage": 85.5,
       "posted_at": "2026-12-03T04:38:25.205871+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "ltimindtree_cb0f0839c33c1aba",
@@ -689,7 +923,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "nextpower_e3c2bb86f2039c65",
@@ -962,7 +1196,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-07"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -1105,7 +1339,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
@@ -1222,7 +1456,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-26T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-01"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "optum_9cbcac8ae09d146b",
@@ -1235,7 +1469,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-04"
+      "last_seen_date": "2026-12-09"
     },
     {
       "uid": "recruitbots_ai_3e82fe98c5bdc900",
