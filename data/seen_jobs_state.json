@@ -1,7 +1,111 @@
 {
-  "updated_at_utc": "2026-12-09T17:06:49.751351+00:00",
-  "total_tracked": 120,
+  "updated_at_utc": "2026-12-10T18:40:02.871315+00:00",
+  "total_tracked": 128,
   "seen_jobs": [
+    {
+      "uid": "accenture_in_23d602da07ff725b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4500486363",
+      "title": "AI / ML Engineer",
+      "company": "Accenture in India",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "avanade_138a6ebab4df48d6",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-%E2%80%93-azure-ai-foundry-at-avanade-4484448869",
+      "title": "AI Engineer \u2013 Azure AI Foundry",
+      "company": "Avanade",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 42.0,
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "avathon_20741393ab808647",
+      "canonical_url": "https://in.linkedin.com/jobs/view/forward-ai-engineer-agentic-ai-at-avathon-4421696823",
+      "title": "Forward AI Engineer - Agentic AI",
+      "company": "Avathon",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "ericsson_c84f83529d0e6416",
+      "canonical_url": "https://www.naukri.com/job-listings-llm-dataset-and-post-training-engr-ericsson-india-global-services-pvt-ltd-noida-kolkata-chennai-gurugram-bengaluru-0-to-2-years-101226502181",
+      "title": "LLM Dataset and Post-Training Engr",
+      "company": "Ericsson",
+      "location": "Bangalore, Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 98.8,
+      "posted_at": "2026-12-10T15:39:27.117636+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "infosys_1cb3adf0ef69c5ab",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-rag-engineer-at-infosys-4491887816",
+      "title": "Generative AI & RAG Engineer",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 74.8,
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "intel_c9bb296383e8b6a8",
+      "canonical_url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/India-Bangalore/AI-Model-Optimization-Engineer_JR0288104-1",
+      "title": "AI Model Optimization Engineer",
+      "company": "Intel",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Company Career (Intel / Workday)",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-04T18:39:09.041991+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "msd_1fc9d551e0ee9988",
+      "canonical_url": "https://in.linkedin.com/jobs/view/specialist-ai-engineering-at-msd-4442798514",
+      "title": "Specialist, AI Engineering",
+      "company": "MSD",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
+    {
+      "uid": "nlb_services_f3d26388de1ec63b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/gen-ai-at-nlb-services-4499339148",
+      "title": "Gen AI",
+      "company": "NLB Services",
+      "location": "Remote (Kolkata, West Bengal, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_date": "2026-12-10",
+      "last_seen_date": "2026-12-10"
+    },
     {
       "uid": "aabhyasa_4b2589d70737258b",
       "canonical_url": "https://www.naukri.com/job-listings-python-developer-ai-ml-aabhyasa-technologies-pvt-ltd-varanasi-bengaluru-1-to-3-years-081226502838",
@@ -13,7 +117,7 @@
       "match_percentage": 99.0,
       "posted_at": "2026-12-08T17:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "ada_a64e477a55eb6141",
@@ -39,7 +143,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -52,7 +156,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-07T00:00:00+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "honhr_0886a914e6451fc0",
@@ -65,7 +169,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-06T00:00:00+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "honhr_a664f164be45abea",
@@ -91,7 +195,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-08T17:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "infosys_58271ed23d870b84",
@@ -130,7 +234,7 @@
       "match_percentage": 80.8,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "mycareernet_167d28039db49c16",
@@ -156,7 +260,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "pavesoft_a1b8cec6fa34e128",
@@ -247,7 +351,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "capgemini_3144fa81db7caec7",
@@ -416,7 +520,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -507,7 +611,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "korvage_information_tech_aeee4d70be4a42c5",
@@ -546,7 +650,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "okulr_techminds_c293bea32dc32bb7",
@@ -598,7 +702,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -767,7 +871,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "ett_careermove_48ffb524e5c56f07",
@@ -793,7 +897,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "shuru_25860466579430ad",
@@ -806,7 +910,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "texas_instruments_4051fca6c48d1413",
@@ -832,7 +936,7 @@
       "match_percentage": 76.5,
       "posted_at": "2026-12-04T12:20:28.549985+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "threatxintel_bc164067fa2287b8",
@@ -923,7 +1027,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-04T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "nextpower_e3c2bb86f2039c65",
@@ -1196,7 +1300,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -1339,7 +1443,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-10"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
