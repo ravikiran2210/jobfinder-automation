@@ -1,7 +1,124 @@
 {
-  "updated_at_utc": "2026-12-10T18:40:02.871315+00:00",
-  "total_tracked": 128,
+  "updated_at_utc": "2026-12-11T19:56:11.178015+00:00",
+  "total_tracked": 137,
   "seen_jobs": [
+    {
+      "uid": "ecolab_fd4c3b2a59d2cfe0",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-ecolab-4476927777",
+      "title": "AI Engineer",
+      "company": "Ecolab",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "infosys_f45fd983311826d5",
+      "canonical_url": "https://in.linkedin.com/jobs/view/agentic-ai-engineer-at-infosys-4500135861",
+      "title": "Agentic AI Engineer",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "msd_c75cd78ec1d6f7bd",
+      "canonical_url": "https://in.linkedin.com/jobs/view/spclst-ai-engineering-at-msd-4491591658",
+      "title": "Spclst , AI Engineering",
+      "company": "MSD",
+      "location": "Remote (Hyderabad)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "optum_79a5a675f4f57787",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-or-ml-engineer-at-optum-india-4501322003",
+      "title": "AI or ML Engineer",
+      "company": "Optum India",
+      "location": "Remote (Hyderabad)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "paribus_ai_42bd047bd0304537",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-backend-engineer-at-paribus-ai-4500658881",
+      "title": "Python Backend Engineer",
+      "company": "Paribus AI",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "people_prime_worldwide_33aa7e97d3253f47",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-people-prime-worldwide-4501343691",
+      "title": "Python Developer",
+      "company": "People Prime Worldwide",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "talentrabbit_291cc8d53c1dc46d",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-talentrabbit-4499162174",
+      "title": "Python Developer",
+      "company": "TalentRabbit",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "viraaj_hr_3469cf0b244fe86f",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-viraaj-hr-solutions-private-limited-4499687820",
+      "title": "Python Developer",
+      "company": "Viraaj HR Solutions Private Limited",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-10T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
+    {
+      "uid": "vois_26c0e91aa0d7dac1",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-agentic-ai-developer-vois-at-vois-4499178204",
+      "title": "Generative AI & Agentic AI Developer - VOIS",
+      "company": "VOIS",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-11T00:00:00+00:00",
+      "first_seen_date": "2026-12-11",
+      "last_seen_date": "2026-12-11"
+    },
     {
       "uid": "accenture_in_23d602da07ff725b",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-at-accenture-in-india-4500486363",
@@ -65,7 +182,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-10T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "intel_c9bb296383e8b6a8",
@@ -104,7 +221,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-09T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "aabhyasa_4b2589d70737258b",
@@ -351,7 +468,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "capgemini_3144fa81db7caec7",
@@ -520,7 +637,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -975,7 +1092,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-08"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -1443,7 +1560,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2026-12-11"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
