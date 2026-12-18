@@ -1,7 +1,72 @@
 {
-  "updated_at_utc": "2026-12-17T10:14:41.648641+00:00",
-  "total_tracked": 203,
+  "updated_at_utc": "2026-12-18T09:54:51.222638+00:00",
+  "total_tracked": 208,
   "seen_jobs": [
+    {
+      "uid": "confidential_6996316a6ecb68e7",
+      "canonical_url": "https://in.linkedin.com/jobs/view/llm-developer-at-confidential-4493632025",
+      "title": "LLM Developer",
+      "company": "Confidential",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18"
+    },
+    {
+      "uid": "hiringhood_e744bffc01eff2be",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-full-stack-developer-at-hiringhood-4500959443",
+      "title": "Python Full Stack Developer",
+      "company": "Hiringhood",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18"
+    },
+    {
+      "uid": "hitachi_1095baaa8fe472ef",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-developer-at-hitachi-solutions-india-pvt-ltd-4502360884",
+      "title": "AI Developer",
+      "company": "Hitachi Solutions India Pvt Ltd",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18"
+    },
+    {
+      "uid": "msd_19b77c230e33bb00",
+      "canonical_url": "https://in.linkedin.com/jobs/view/associate-specialist-ai-engineer-agentic-products-fde-at-msd-4503724782",
+      "title": "Associate Specialist - AI Engineer, Agentic Products-FDE",
+      "company": "MSD",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-17T00:00:00+00:00",
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18"
+    },
+    {
+      "uid": "siemens_healthineers_b1ed4fff89970c41",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-siemens-healthcare-bengaluru-0-to-3-years-171226501856",
+      "title": "AI Engineer",
+      "company": "Siemens Healthineers",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-17T09:54:11.436045+00:00",
+      "first_seen_date": "2026-12-18",
+      "last_seen_date": "2026-12-18"
+    },
     {
       "uid": "amazon_5decc73cc85801e9",
       "canonical_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-ii-field-ai-inference-at-amazon-4503260001",
@@ -91,7 +156,7 @@
       "match_percentage": 72.8,
       "posted_at": "2026-12-17T07:13:58.296659+00:00",
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "infosys_fe5a94e5cbdeca94",
@@ -182,7 +247,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "diginnovators_8bf0ca1fc3d2da69",
@@ -247,7 +312,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -299,7 +364,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "synechron_9a416d224c0a2d65",
@@ -312,7 +377,7 @@
       "match_percentage": 83.1,
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "advanced_energy_94955228558c0423",
@@ -351,7 +416,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "citi_e6436df83c4f7eb7",
@@ -364,7 +429,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "docusign_686fe2a4368f12ac",
@@ -481,7 +546,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "databricks_c4fcf16803f0c0f1",
@@ -533,7 +598,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-13T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "jumbo_consulting_8448e2499d23bb6b",
@@ -559,7 +624,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-14T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "lrr_bdfcc0f1ab9efad2",
@@ -572,7 +637,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "synechron_080ee0818c01ac15",
@@ -767,7 +832,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-12"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "foundrings_llp_e59cbd820b9ca725",
@@ -871,7 +936,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "infosys_f45fd983311826d5",
@@ -949,7 +1014,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "viraaj_hr_3469cf0b244fe86f",
@@ -1118,7 +1183,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -1482,7 +1547,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "exl_00d1dcfe87def397",
@@ -1924,7 +1989,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "vrize_cd4e58ef85259392",
@@ -1950,7 +2015,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-17"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -2418,7 +2483,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-14"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
@@ -2548,7 +2613,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-12"
+      "last_seen_date": "2026-12-18"
     },
     {
       "uid": "recruitbots_ai_3e82fe98c5bdc900",
