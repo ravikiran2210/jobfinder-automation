@@ -1,7 +1,137 @@
 {
-  "updated_at_utc": "2026-12-18T09:54:51.222638+00:00",
-  "total_tracked": 208,
+  "updated_at_utc": "2026-12-19T09:29:48.990151+00:00",
+  "total_tracked": 218,
   "seen_jobs": [
+    {
+      "uid": "abc_fitness_adacfa0a2c50f792",
+      "canonical_url": "https://www.naukri.com/job-listings-junior-ai-engineer-1-abc-fitness-solutions-hyderabad-0-to-2-years-181226501555",
+      "title": "Junior AI Engineer-1",
+      "company": "ABC Fitness Solutions",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "auxoai_abeeac3b28ed0e01",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-fde-auxoai-bengaluru-1-to-3-years-181226501515",
+      "title": "AI Engineer (FDE)",
+      "company": "Auxoai",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 74.8,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "citi_847f62c27622f85e",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-software-engineer-at-citi-4484200648",
+      "title": "Generative AI Software Engineer",
+      "company": "Citi",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "kalvi_career_education_81bee99d2bfee151",
+      "canonical_url": "https://www.naukri.com/job-listings-generative-ai-desginer-internship-role-kalvi-career-education-bengaluru-0-to-2-years-171226024183",
+      "title": "Generative AI Desginer - Internship Role",
+      "company": "Kalvi Career Education",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "mi_infotech_1e308887729e9606",
+      "canonical_url": "https://www.naukri.com/job-listings-walk-in-software-developer-python-java-dotnet-sql-mi-infotech-chennai-0-to-5-years-171226037277",
+      "title": "Walk-in || Software Developer - Python , Java , Dotnet , SQL",
+      "company": "MI infotech",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "mohar_tech_75ac1dac7cd6c601",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-mohar-tech-pune-1-to-3-years-171226500984",
+      "title": "Python Developer",
+      "company": "Mohar Tech",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 90.9,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "neuranx_ai_ab1c9f8c6b6206bd",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-%E2%80%93-python-chennai-at-neuranx-ai-4503351260",
+      "title": "AI/ML Engineer \u2013 Python (Chennai)",
+      "company": "NeuraNx.ai",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-19T00:00:00+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "novisync_06fe359f5eba3850",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-novisync-solutions-india-private-limited-bengaluru-0-to-2-years-171226500274",
+      "title": "Python Developer",
+      "company": "Novisync Solutions India",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "saaki_argus_and_averil_c_c10b72a6eee731e8",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-saaki-argus-and-averil-consulting-4503990566",
+      "title": "Generative AI Engineer",
+      "company": "Saaki Argus and Averil Consulting",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
+    {
+      "uid": "tvm_infotech_15dca0be48b7add1",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-fresher-tvm-infotech-chennai-0-to-1-years-181226026500",
+      "title": "AI Engineer - Fresher",
+      "company": "TVM Infotech Private Limited",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.7,
+      "posted_at": "2026-12-18T09:29:12.748210+00:00",
+      "first_seen_date": "2026-12-19",
+      "last_seen_date": "2026-12-19"
+    },
     {
       "uid": "confidential_6996316a6ecb68e7",
       "canonical_url": "https://in.linkedin.com/jobs/view/llm-developer-at-confidential-4493632025",
@@ -52,7 +182,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-17T00:00:00+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "siemens_healthineers_b1ed4fff89970c41",
@@ -65,7 +195,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-17T09:54:11.436045+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "amazon_5decc73cc85801e9",
@@ -156,7 +286,7 @@
       "match_percentage": 72.8,
       "posted_at": "2026-12-17T07:13:58.296659+00:00",
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "infosys_fe5a94e5cbdeca94",
@@ -312,7 +442,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -338,7 +468,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-16T11:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "srijan_now_material_e9d672c64c98453d",
@@ -364,7 +494,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "synechron_9a416d224c0a2d65",
@@ -416,7 +546,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "citi_e6436df83c4f7eb7",
@@ -429,7 +559,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "docusign_686fe2a4368f12ac",
@@ -546,7 +676,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "databricks_c4fcf16803f0c0f1",
@@ -598,7 +728,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-13T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "jumbo_consulting_8448e2499d23bb6b",
@@ -637,7 +767,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "synechron_080ee0818c01ac15",
@@ -689,7 +819,7 @@
       "match_percentage": 86.9,
       "posted_at": "2026-12-13T15:07:16.858566+00:00",
       "first_seen_date": "2026-12-13",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "aplusa_bc6b54d757cf8d39",
@@ -702,7 +832,7 @@
       "match_percentage": 97.3,
       "posted_at": "2026-12-13T15:07:16.858566+00:00",
       "first_seen_date": "2026-12-13",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "company_3229f644ef633efb",
@@ -793,7 +923,7 @@
       "match_percentage": 89.4,
       "posted_at": "2026-12-12T18:07:16.858566+00:00",
       "first_seen_date": "2026-12-13",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "synpulse_23a1e98365cb35a5",
@@ -975,7 +1105,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-15"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "paribus_ai_42bd047bd0304537",
@@ -1014,7 +1144,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "viraaj_hr_3469cf0b244fe86f",
@@ -1183,7 +1313,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -1638,7 +1768,7 @@
       "match_percentage": 84.2,
       "posted_at": "2026-12-04T13:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-09"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "knowledgesprint_12b4197a8d3a24f0",
@@ -1989,7 +2119,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "vrize_cd4e58ef85259392",
@@ -2015,7 +2145,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -2340,7 +2470,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -2691,7 +2821,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-25T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-19"
     },
     {
       "uid": "ust_b9bc785b63d9f78b",
