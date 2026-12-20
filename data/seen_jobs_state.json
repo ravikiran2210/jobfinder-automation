@@ -1,7 +1,33 @@
 {
-  "updated_at_utc": "2026-12-19T09:29:48.990151+00:00",
-  "total_tracked": 218,
+  "updated_at_utc": "2026-12-20T09:38:23.154652+00:00",
+  "total_tracked": 220,
   "seen_jobs": [
+    {
+      "uid": "lightmetrics_ba0f56101b086e00",
+      "canonical_url": "https://www.naukri.com/job-listings-software-engineer-ai-lightmetrics-bengaluru-0-to-3-years-181226502470",
+      "title": "Software Engineer - AI",
+      "company": "Lightmetrics",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 72.8,
+      "posted_at": "2026-12-19T09:37:37.276327+00:00",
+      "first_seen_date": "2026-12-20",
+      "last_seen_date": "2026-12-20"
+    },
+    {
+      "uid": "talentrabbit_456a1c0efb5afde1",
+      "canonical_url": "https://in.linkedin.com/jobs/view/python-developer-at-talentrabbit-4502582874",
+      "title": "Python Developer",
+      "company": "TalentRabbit",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-19T00:00:00+00:00",
+      "first_seen_date": "2026-12-20",
+      "last_seen_date": "2026-12-20"
+    },
     {
       "uid": "abc_fitness_adacfa0a2c50f792",
       "canonical_url": "https://www.naukri.com/job-listings-junior-ai-engineer-1-abc-fitness-solutions-hyderabad-0-to-2-years-181226501555",
@@ -26,7 +52,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "citi_847f62c27622f85e",
@@ -52,7 +78,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "mi_infotech_1e308887729e9606",
@@ -65,7 +91,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "mohar_tech_75ac1dac7cd6c601",
@@ -78,7 +104,7 @@
       "match_percentage": 90.9,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "neuranx_ai_ab1c9f8c6b6206bd",
@@ -104,7 +130,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "saaki_argus_and_averil_c_c10b72a6eee731e8",
@@ -130,7 +156,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -195,7 +221,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-17T09:54:11.436045+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "amazon_5decc73cc85801e9",
@@ -286,7 +312,7 @@
       "match_percentage": 72.8,
       "posted_at": "2026-12-17T07:13:58.296659+00:00",
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "infosys_fe5a94e5cbdeca94",
@@ -377,7 +403,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "diginnovators_8bf0ca1fc3d2da69",
@@ -442,7 +468,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -468,7 +494,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-16T11:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "srijan_now_material_e9d672c64c98453d",
@@ -494,7 +520,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "synechron_9a416d224c0a2d65",
@@ -546,7 +572,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "citi_e6436df83c4f7eb7",
@@ -559,7 +585,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-15T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "docusign_686fe2a4368f12ac",
@@ -676,7 +702,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "databricks_c4fcf16803f0c0f1",
@@ -754,7 +780,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-14T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "lrr_bdfcc0f1ab9efad2",
@@ -767,7 +793,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-14T16:46:52.300101+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "synechron_080ee0818c01ac15",
@@ -1066,7 +1092,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "infosys_f45fd983311826d5",
@@ -1183,7 +1209,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-09T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "avanade_138a6ebab4df48d6",
@@ -1235,7 +1261,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-10T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-13"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "intel_c9bb296383e8b6a8",
@@ -1313,7 +1339,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -1586,7 +1612,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-13"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "inventia_healthcare_d5ad9aed33d03ac9",
@@ -1677,7 +1703,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "exl_00d1dcfe87def397",
@@ -1768,7 +1794,7 @@
       "match_percentage": 84.2,
       "posted_at": "2026-12-04T13:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "knowledgesprint_12b4197a8d3a24f0",
@@ -2145,7 +2171,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -2288,7 +2314,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-06"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "amplelogic_46019c7252490f46",
@@ -2470,7 +2496,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -2743,7 +2769,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-18"
+      "last_seen_date": "2026-12-20"
     },
     {
       "uid": "recruitbots_ai_3e82fe98c5bdc900",
