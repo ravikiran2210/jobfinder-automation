@@ -1,7 +1,137 @@
 {
-  "updated_at_utc": "2026-12-21T10:58:34.141842+00:00",
-  "total_tracked": 226,
+  "updated_at_utc": "2026-12-22T10:34:35.297893+00:00",
+  "total_tracked": 236,
   "seen_jobs": [
+    {
+      "uid": "bairesdev_c53d01c141df9ca6",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-remote-work-at-bairesdev-4504065476",
+      "title": "AI Engineer - Remote Work",
+      "company": "BairesDev",
+      "location": "Remote (Chennai)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "cornerstone_46d3c45ddb9a21bc",
+      "canonical_url": "https://www.naukri.com/job-listings-associate-ai-engineer-cornerstone-ondemand-enterprise-indiaprivate-limited-hyderabad-0-to-2-years-211226922729",
+      "title": "Associate AI Engineer",
+      "company": "Cornerstone",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 89.3,
+      "posted_at": "2026-12-21T10:33:56.345541+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "ecolab_f738ad886e68b5a2",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-ecolab-4461068390",
+      "title": "AI Engineer",
+      "company": "Ecolab",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "hewlett_packard_enterpri_2adbd364991f6265",
+      "canonical_url": "https://in.linkedin.com/jobs/view/storage-ai-specialist-at-hewlett-packard-enterprise-4504144009",
+      "title": "Storage AI Specialist",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "lahara_protocol_labs_69084049da7a5f90",
+      "canonical_url": "https://in.linkedin.com/jobs/view/software-engineer-artificial-intelligence-and-machine-learning-4503974034",
+      "title": "Software Engineer Artificial Intelligence And Machine Learning",
+      "company": "Lahara Protocol Labs Private Limited",
+      "location": "Remote (Kochi, Kerala, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "optum_110cbe78196679f9",
+      "canonical_url": "https://in.linkedin.com/jobs/view/associate-ai-ml-engineer-golang-python-agentic-ai-at-optum-india-4505100895",
+      "title": "Associate AI/ML Engineer - golang, python, agentic AI",
+      "company": "Optum India",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "plex_d0a04777623545bb",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-plex-4503108692",
+      "title": "AI Engineer",
+      "company": "Plex",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "scikiq_59a4f484dd71b002",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-scikiq-4504146730",
+      "title": "Generative AI Engineer",
+      "company": "SCIKIQ",
+      "location": "Remote (Gurugram, Haryana, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "the_hartford_e6951fd66efd37d0",
+      "canonical_url": "https://in.linkedin.com/jobs/view/software-engineer-agentic-ai-at-the-hartford-india-4501608161",
+      "title": "Software Engineer - Agentic AI",
+      "company": "The Hartford India",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
+    {
+      "uid": "ust_697637b175b458d6",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ml-engineer-ii-at-ust-4502885031",
+      "title": "ML Engineer II",
+      "company": "UST",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-21T00:00:00+00:00",
+      "first_seen_date": "2026-12-22",
+      "last_seen_date": "2026-12-22"
+    },
     {
       "uid": "anvriksh_tech_llp_58601f665222fe62",
       "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-anvriksh-tech-solutions-llp-4502878147",
@@ -52,7 +182,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-20T00:00:00+00:00",
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "flexiple_01ab691ef767f123",
@@ -78,7 +208,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "lightmetrics_ba0f56101b086e00",
@@ -234,7 +364,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -299,7 +429,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-17T09:54:11.436045+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "amazon_5decc73cc85801e9",
@@ -390,7 +520,7 @@
       "match_percentage": 72.8,
       "posted_at": "2026-12-17T07:13:58.296659+00:00",
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "infosys_fe5a94e5cbdeca94",
@@ -481,7 +611,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-16T00:00:00+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "diginnovators_8bf0ca1fc3d2da69",
@@ -546,7 +676,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -832,7 +962,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-13T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "jumbo_consulting_8448e2499d23bb6b",
@@ -1118,7 +1248,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-12T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-13"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "scoutit_cca387593930e238",
@@ -1131,7 +1261,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-12T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-13"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "thermo_fisher_scientific_8bae26bd6efd81f5",
@@ -1209,7 +1339,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "paribus_ai_42bd047bd0304537",
@@ -1417,7 +1547,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -2223,7 +2353,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "vrize_cd4e58ef85259392",
@@ -2249,7 +2379,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-20"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -2821,7 +2951,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-06"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "nuplay_ai_ecc4418bb476dc5b",
@@ -2925,7 +3055,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-11-25T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-19"
+      "last_seen_date": "2026-12-22"
     },
     {
       "uid": "ust_b9bc785b63d9f78b",
