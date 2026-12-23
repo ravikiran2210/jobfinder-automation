@@ -1,7 +1,98 @@
 {
-  "updated_at_utc": "2026-12-22T10:34:35.297893+00:00",
-  "total_tracked": 236,
+  "updated_at_utc": "2026-12-23T10:34:25.249016+00:00",
+  "total_tracked": 243,
   "seen_jobs": [
+    {
+      "uid": "innova_esi_2a30ac4bd059ce2b",
+      "canonical_url": "https://in.linkedin.com/jobs/view/genai-agentic-ai-engineer-%E2%80%93-gcp-at-innova-esi-4505911781",
+      "title": "GenAI / Agentic AI Engineer \u2013 GCP",
+      "company": "Innova ESI",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 84.2,
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "lloyd_s_list_intelligenc_e412f6a8b537ddb8",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-lloyd-s-list-intelligence-4504488278",
+      "title": "AI Engineer",
+      "company": "Lloyd's List Intelligence",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-22T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "msd_8b5f0d01fe09bf43",
+      "canonical_url": "https://in.linkedin.com/jobs/view/associate-specialist-ai-engineer-agentic-products-fde-at-msd-4503973673",
+      "title": "Associate Specialist, AI Engineer Agentic Products-FDE",
+      "company": "MSD",
+      "location": "Remote (Hyderabad)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-18T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "nxtwave_disruptive_cd7d8b80ca4f66bf",
+      "canonical_url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-nxtwave-disruptive-technologies-hyderabad-0-to-1-years-231226018415",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Nxtwave Disruptive Technologies",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 92.1,
+      "posted_at": "2026-12-23T07:33:46.857203+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "optum_aa951aad7eb81bac",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-engineer-golang-ai-ml-at-optum-india-4505481665",
+      "title": "AI/ML Engineer - golang, AI/ML",
+      "company": "Optum India",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-22T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "techcarrot_aee6e1b518bc8613",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-techcarrot-4504634950",
+      "title": "AI Engineer",
+      "company": "techcarrot",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
+    {
+      "uid": "ust_edc0270135a60b57",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ml-engineer-i-at-ust-4503515725",
+      "title": "ML Engineer I",
+      "company": "UST",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-22T00:00:00+00:00",
+      "first_seen_date": "2026-12-23",
+      "last_seen_date": "2026-12-23"
+    },
     {
       "uid": "bairesdev_c53d01c141df9ca6",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-remote-work-at-bairesdev-4504065476",
@@ -26,7 +117,7 @@
       "match_percentage": 89.3,
       "posted_at": "2026-12-21T10:33:56.345541+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "ecolab_f738ad886e68b5a2",
@@ -65,7 +156,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "optum_110cbe78196679f9",
@@ -104,7 +195,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "the_hartford_e6951fd66efd37d0",
@@ -182,7 +273,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-20T00:00:00+00:00",
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "flexiple_01ab691ef767f123",
@@ -364,7 +455,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -429,7 +520,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-17T09:54:11.436045+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "amazon_5decc73cc85801e9",
@@ -520,7 +611,7 @@
       "match_percentage": 72.8,
       "posted_at": "2026-12-17T07:13:58.296659+00:00",
       "first_seen_date": "2026-12-17",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "infosys_fe5a94e5cbdeca94",
@@ -676,7 +767,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -962,7 +1053,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-13T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "jumbo_consulting_8448e2499d23bb6b",
@@ -1339,7 +1430,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "paribus_ai_42bd047bd0304537",
@@ -1547,7 +1638,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -2353,7 +2444,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-05",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "vrize_cd4e58ef85259392",
@@ -2379,7 +2470,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "accufy_4a2609f3e2912dab",
@@ -2847,7 +2938,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-23"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
