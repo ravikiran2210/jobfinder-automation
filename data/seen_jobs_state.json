@@ -1,7 +1,150 @@
 {
-  "updated_at_utc": "2026-12-23T10:34:25.249016+00:00",
-  "total_tracked": 243,
+  "updated_at_utc": "2026-12-24T10:45:33.918212+00:00",
+  "total_tracked": 254,
   "seen_jobs": [
+    {
+      "uid": "axat_6b2300c6268be42e",
+      "canonical_url": "https://www.naukri.com/job-listings-python-software-developer-axat-technologies-navi-mumbai-0-to-1-years-231226013958",
+      "title": "Python Software Developer",
+      "company": "Axat Technologies",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 82.7,
+      "posted_at": "2026-12-23T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "cognizant_2999e2f889fb79fa",
+      "canonical_url": "https://www.naukri.com/job-listings-hiring-freshers-llb-llm-graduates-cognizant-hyderabad-0-to-1-years-241226014347",
+      "title": "Walk-in || Hiring Freshers - LLB/LLM Graduates",
+      "company": "Cognizant",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 94.1,
+      "posted_at": "2026-12-24T07:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "deloitte_852a7e24dd1005e7",
+      "canonical_url": "https://in.linkedin.com/jobs/view/firm-software-engineer-ii-applied-ai-engineer-at-deloitte-4504698812",
+      "title": "FIRM SOFTWARE ENGINEER II- APPLIED AI ENGINEER",
+      "company": "Deloitte",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "emagine_df4f3ca7b1d66865",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-emagine-4504671361",
+      "title": "AI Engineer",
+      "company": "emagine",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "globaldata_07f2ce793f922571",
+      "canonical_url": "https://www.naukri.com/job-listings-opening-for-data-engineer-ai-palette-blr-globaldata-bengaluru-1-to-3-years-241126015302",
+      "title": "Job Opening For Data Engineer @Ai Palette BLR",
+      "company": "Globaldata",
+      "location": "Bangalore",
+      "work_mode": "Hybrid",
+      "source": "Naukri",
+      "match_percentage": 98.0,
+      "posted_at": "2026-12-22T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "hitachi_5fe12c24883557ca",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-software-engineer-hitachi-solutions-chennai-0-to-2-years-211226503610",
+      "title": "AI Software Engineer",
+      "company": "Hitachi Solutions",
+      "location": "Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 93.6,
+      "posted_at": "2026-12-22T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "indegene_4a739f112da9a32c",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-indegene-bengaluru-2-to-3-years-221226022070",
+      "title": "AI Engineer",
+      "company": "Indegene",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 94.1,
+      "posted_at": "2026-12-22T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "next_learn_f22ae5d65700b95d",
+      "canonical_url": "https://www.naukri.com/job-listings-artificial-intelligence-engineer-next-learn-technologies-bengaluru-1-to-3-years-231226500795",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Next Learn Technologies",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 96.8,
+      "posted_at": "2026-12-23T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "nuplay_ai_9185e84463915e29",
+      "canonical_url": "https://in.linkedin.com/jobs/view/machine-learning-engineer-at-nuplay-ai-4504679723",
+      "title": "Machine Learning Engineer",
+      "company": "NuPlay AI",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-23T00:00:00+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "rapportsoft_vyntra_ai_la_83c4b3c339f59f00",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-ml-engineer-rapportsoft-vyntra-ai-labs-pune-0-to-1-years-221226018695",
+      "title": "Ai Ml Engineer",
+      "company": "Rapportsoft - Vyntra AI Labs",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 93.7,
+      "posted_at": "2026-12-22T10:45:00.112704+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
+    {
+      "uid": "teamware_ce1bff57f233bd72",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-agent-engineer-at-teamware-solutions-4506135205",
+      "title": "AI Agent Engineer",
+      "company": "Teamware Solutions",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-24T00:00:00+00:00",
+      "first_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-24"
+    },
     {
       "uid": "innova_esi_2a30ac4bd059ce2b",
       "canonical_url": "https://in.linkedin.com/jobs/view/genai-agentic-ai-engineer-%E2%80%93-gcp-at-innova-esi-4505911781",
@@ -39,7 +182,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-23",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "nxtwave_disruptive_cd7d8b80ca4f66bf",
@@ -52,7 +195,7 @@
       "match_percentage": 92.1,
       "posted_at": "2026-12-23T07:33:46.857203+00:00",
       "first_seen_date": "2026-12-23",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "optum_aa951aad7eb81bac",
@@ -117,7 +260,7 @@
       "match_percentage": 89.3,
       "posted_at": "2026-12-21T10:33:56.345541+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "ecolab_f738ad886e68b5a2",
@@ -156,7 +299,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "optum_110cbe78196679f9",
@@ -182,7 +325,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-21T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "scikiq_59a4f484dd71b002",
@@ -195,7 +338,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "the_hartford_e6951fd66efd37d0",
@@ -273,7 +416,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-20T00:00:00+00:00",
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "flexiple_01ab691ef767f123",
@@ -286,7 +429,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-20T00:00:00+00:00",
       "first_seen_date": "2026-12-21",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "info_origin_a947c7ab704c291f",
@@ -429,7 +572,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "saaki_argus_and_averil_c_c10b72a6eee731e8",
@@ -455,7 +598,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -520,7 +663,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-17T09:54:11.436045+00:00",
       "first_seen_date": "2026-12-18",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "amazon_5decc73cc85801e9",
@@ -767,7 +910,7 @@
       "match_percentage": 93.7,
       "posted_at": "2026-12-15T14:40:04.693874+00:00",
       "first_seen_date": "2026-12-16",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "ncircle_tech_6997fb67414980c1",
@@ -1053,7 +1196,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-13T00:00:00+00:00",
       "first_seen_date": "2026-12-14",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "jumbo_consulting_8448e2499d23bb6b",
@@ -1339,7 +1482,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-12T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "scoutit_cca387593930e238",
@@ -1352,7 +1495,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-12T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "thermo_fisher_scientific_8bae26bd6efd81f5",
@@ -1508,7 +1651,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-09T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "avanade_138a6ebab4df48d6",
@@ -1638,7 +1781,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-09T14:06:06.317051+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-23"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "ema_82b0a8f261c7a4d1",
@@ -2197,7 +2340,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-16"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -2613,7 +2756,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-02T00:00:00+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-20"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "amplelogic_46019c7252490f46",
@@ -2795,7 +2938,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-21"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -3042,7 +3185,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-11-30T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-22"
+      "last_seen_date": "2026-12-24"
     },
     {
       "uid": "nuplay_ai_ecc4418bb476dc5b",
