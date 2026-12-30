@@ -1,7 +1,124 @@
 {
-  "updated_at_utc": "2026-12-29T11:25:08.657833+00:00",
-  "total_tracked": 288,
+  "updated_at_utc": "2026-12-30T11:00:34.089790+00:00",
+  "total_tracked": 297,
   "seen_jobs": [
+    {
+      "uid": "capco_41b3012552e80d73",
+      "canonical_url": "https://in.linkedin.com/jobs/view/fde-ai-engineer-at-capco-4491545918",
+      "title": "FDE AI Engineer",
+      "company": "Capco",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2026-12-30T00:00:00+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "foundrings_llp_363562632984e726",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-python-remote-work-at-foundrings-llp-4507095436",
+      "title": "AI Engineer (Python) - Remote Work",
+      "company": "Foundrings LLP",
+      "location": "Remote (Indore, Madhya Pradesh, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "infosys_6435de24b4d7df8f",
+      "canonical_url": "https://www.naukri.com/job-listings-python-full-stack-developer-1-2-yrs-pan-india-infosys-hyderabad-chennai-bengaluru-1-to-2-years-291226025428",
+      "title": "Python Full Stack Developer(1-2 yrs)-Pan India",
+      "company": "Infosys",
+      "location": "Hyderabad, Bangalore, Chennai",
+      "work_mode": "Hybrid",
+      "source": "Naukri",
+      "match_percentage": 98.8,
+      "posted_at": "2026-12-30T07:59:31.920179+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "infosys_89cac83a37525aac",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-application-engineer-at-infosys-4505825141",
+      "title": "AI Application Engineer",
+      "company": "Infosys",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-28T00:00:00+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "infosys_8f932b4838664958",
+      "canonical_url": "https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226010771",
+      "title": "Python Fullstack Developer",
+      "company": "Infosys",
+      "location": "Hyderabad, Bangalore, Chennai",
+      "work_mode": "Hybrid",
+      "source": "Naukri",
+      "match_percentage": 97.2,
+      "posted_at": "2026-12-30T07:59:31.920179+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "infosys_ae1688ea930cb214",
+      "canonical_url": "https://www.naukri.com/job-listings-python-fullstack-developer-1-2-yrs-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025151",
+      "title": "Python Fullstack Developer (1-2 yrs)-Pan India",
+      "company": "Infosys",
+      "location": "Hyderabad, Bangalore, Pune",
+      "work_mode": "Hybrid",
+      "source": "Naukri",
+      "match_percentage": 98.8,
+      "posted_at": "2026-12-29T10:59:31.920179+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "infosys_cff94b928d740d16",
+      "canonical_url": "https://www.naukri.com/job-listings-python-fullstack-developer-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023900",
+      "title": "Python Fullstack Developer- PAN INDIA (0-2 Years)",
+      "company": "Infosys",
+      "location": "Hyderabad, Bangalore, Chennai",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 89.3,
+      "posted_at": "2026-12-30T07:59:31.920179+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "qloron_c03bfa083a019c9c",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-agent-engineer-generative-ai-engineer-at-qloron-pvt-ltd-4505827642",
+      "title": ": AI Agent Engineer / Generative AI Engineer",
+      "company": "Qloron Pvt Ltd",
+      "location": "Remote (Mumbai Metropolitan Region)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
+    {
+      "uid": "shyena_tech_yarns_06df87c2b628943d",
+      "canonical_url": "https://www.naukri.com/job-listings-career-transition-opportunity-ai-engineer-shyena-tech-yarns-pune-2-to-4-years-301226014722",
+      "title": "Walk-in || Career Transition Opportunity - AI Engineer",
+      "company": "Shyena Tech Yarns",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-30T07:59:31.920179+00:00",
+      "first_seen_date": "2026-12-30",
+      "last_seen_date": "2026-12-30"
+    },
     {
       "uid": "bairesdev_91ce9dba50ae9864",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-python-remote-work-at-bairesdev-4505804975",
@@ -13,7 +130,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-28T00:00:00+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "grazign_82e79d61b1fd606a",
@@ -26,7 +143,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-28T11:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "infor_0d226d179492e13d",
@@ -65,7 +182,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-29T08:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "artech_8775092a71aaebac",
@@ -260,7 +377,7 @@
       "match_percentage": 40.5,
       "posted_at": "2026-12-24T10:53:55.223300+00:00",
       "first_seen_date": "2026-12-25",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "motorola_ae41416098c54681",
@@ -364,7 +481,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-24T10:53:55.223300+00:00",
       "first_seen_date": "2026-12-25",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "skild_ai_b579c3e616d00e3c",
@@ -546,7 +663,7 @@
       "match_percentage": 96.8,
       "posted_at": "2026-12-23T10:45:00.112704+00:00",
       "first_seen_date": "2026-12-24",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "nuplay_ai_9185e84463915e29",
@@ -767,7 +884,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-21T00:00:00+00:00",
       "first_seen_date": "2026-12-22",
-      "last_seen_date": "2026-12-24"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "scikiq_59a4f484dd71b002",
@@ -1040,7 +1157,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -1989,7 +2106,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-11"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "msd_c75cd78ec1d6f7bd",
@@ -2431,7 +2548,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "capgemini_3144fa81db7caec7",
@@ -2600,7 +2717,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -2613,7 +2730,7 @@
       "match_percentage": 93.6,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "got_softwares_a247bdbb5f805970",
@@ -2782,7 +2899,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -3120,7 +3237,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-03T00:00:00+00:00",
       "first_seen_date": "2026-12-04",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "predictive_research_llp_15f9ee57076a0e48",
@@ -3380,7 +3497,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
@@ -3523,7 +3640,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-01T00:00:00+00:00",
       "first_seen_date": "2026-12-01",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2026-12-30"
     },
     {
       "uid": "digitals_ai_e63f4e0f4bb88638",
