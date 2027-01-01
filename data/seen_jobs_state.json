@@ -1,7 +1,72 @@
 {
-  "updated_at_utc": "2026-12-31T11:21:39.019643+00:00",
-  "total_tracked": 303,
+  "updated_at_utc": "2027-01-01T11:33:39.719300+00:00",
+  "total_tracked": 308,
   "seen_jobs": [
+    {
+      "uid": "exl_2a177f641fbb77a0",
+      "canonical_url": "https://in.linkedin.com/jobs/view/gen-ai-engineer-at-exl-4446567914",
+      "title": "Gen AI Engineer",
+      "company": "EXL",
+      "location": "Remote (Gurugram, Haryana, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-27T00:00:00+00:00",
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01"
+    },
+    {
+      "uid": "infosys_f1ea4683f0c1692f",
+      "canonical_url": "https://in.linkedin.com/jobs/view/agentic-ai-engineer-at-infosys-4506250745",
+      "title": "Agentic AI Engineer",
+      "company": "Infosys",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01"
+    },
+    {
+      "uid": "terralogic_5c5514d8dad5a85a",
+      "canonical_url": "https://www.naukri.com/job-listings-python-ai-ml-developer-terralogic-software-solutions-bengaluru-0-to-1-years-311226012067",
+      "title": "Python & AI/ML Developer",
+      "company": "Terralogic Software Solutions",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 94.1,
+      "posted_at": "2026-12-31T11:32:47.120642+00:00",
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01"
+    },
+    {
+      "uid": "tradesmart_fintech_7d32e077e4728b4a",
+      "canonical_url": "https://www.naukri.com/job-listings-ai-engineer-stock-market-tradesmart-fintech-mumbai-1-to-3-years-311226023712",
+      "title": "AI Engineer + Stock Market",
+      "company": "Tradesmart Fintech",
+      "location": "Remote (India)",
+      "work_mode": "Remote",
+      "source": "Naukri",
+      "match_percentage": 95.6,
+      "posted_at": "2026-12-31T11:32:47.120642+00:00",
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01"
+    },
+    {
+      "uid": "ust_49a2e60f8b40d8f1",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ml-engineer-at-ust-4489713584",
+      "title": "ML Engineer",
+      "company": "UST",
+      "location": "Remote (Noida, Uttar Pradesh, India)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 78.0,
+      "posted_at": "2026-12-29T00:00:00+00:00",
+      "first_seen_date": "2027-01-01",
+      "last_seen_date": "2027-01-01"
+    },
     {
       "uid": "bnp_paribas_5b15e79528d1f504",
       "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-at-bnp-paribas-4484087570",
@@ -143,7 +208,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "infosys_ae1688ea930cb214",
@@ -169,7 +234,7 @@
       "match_percentage": 89.3,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "qloron_c03bfa083a019c9c",
@@ -182,7 +247,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-29T00:00:00+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "shyena_tech_yarns_06df87c2b628943d",
@@ -195,7 +260,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "bairesdev_91ce9dba50ae9864",
@@ -221,7 +286,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-28T11:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "infor_0d226d179492e13d",
@@ -260,7 +325,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-29T08:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "artech_8775092a71aaebac",
@@ -1235,7 +1300,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -2184,7 +2249,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-11T00:00:00+00:00",
       "first_seen_date": "2026-12-11",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "msd_c75cd78ec1d6f7bd",
@@ -2301,7 +2366,7 @@
       "match_percentage": 42.0,
       "posted_at": "2026-12-10T00:00:00+00:00",
       "first_seen_date": "2026-12-10",
-      "last_seen_date": "2026-12-10"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "avathon_20741393ab808647",
@@ -2431,7 +2496,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-07T00:00:00+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2026-12-29"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "honhr_0886a914e6451fc0",
@@ -2626,7 +2691,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "capgemini_3144fa81db7caec7",
@@ -2639,7 +2704,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-08T00:00:00+00:00",
       "first_seen_date": "2026-12-08",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "capgemini_c89afd20ded05d5c",
@@ -2795,7 +2860,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-05T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "exl_56f7fab3dcb460e9",
@@ -2977,7 +3042,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -2990,7 +3055,7 @@
       "match_percentage": 82.8,
       "posted_at": "2026-12-06T00:00:00+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2026-12-31"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "ust_2d56deb6e8281f56",
@@ -3575,7 +3640,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2026-12-30"
+      "last_seen_date": "2027-01-01"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
