@@ -1,7 +1,72 @@
 {
-  "updated_at_utc": "2027-01-01T11:33:39.719300+00:00",
-  "total_tracked": 308,
+  "updated_at_utc": "2027-01-02T10:40:25.862918+00:00",
+  "total_tracked": 313,
   "seen_jobs": [
+    {
+      "uid": "appscrip_e7201295f4c209b6",
+      "canonical_url": "https://www.naukri.com/job-listings-python-developer-appscrip-bengaluru-0-to-1-years-311226916045",
+      "title": "Python Developer",
+      "company": "Appscrip",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "Naukri",
+      "match_percentage": 72.6,
+      "posted_at": "2026-12-31T10:39:32.578870+00:00",
+      "first_seen_date": "2027-01-02",
+      "last_seen_date": "2027-01-02"
+    },
+    {
+      "uid": "infosys_cd3ad3754467ea35",
+      "canonical_url": "https://in.linkedin.com/jobs/view/generative-ai-genai-rag-developer-at-infosys-4507114522",
+      "title": "Generative AI (GenAI) / RAG Developer",
+      "company": "Infosys",
+      "location": "Bangalore",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 74.8,
+      "posted_at": "2027-01-01T00:00:00+00:00",
+      "first_seen_date": "2027-01-02",
+      "last_seen_date": "2027-01-02"
+    },
+    {
+      "uid": "infosys_ddc8f16c94817b12",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-ml-gen-ai-engineer-at-infosys-4507122149",
+      "title": "AI,ML GEN AI Engineer",
+      "company": "Infosys",
+      "location": "Remote (Bangalore)",
+      "work_mode": "Remote",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 95.6,
+      "posted_at": "2027-01-01T00:00:00+00:00",
+      "first_seen_date": "2027-01-02",
+      "last_seen_date": "2027-01-02"
+    },
+    {
+      "uid": "ubs_36ac965f874a6214",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-forward-deployed-ai-solutions-at-ubs-4506783552",
+      "title": "AI Engineer (Forward Deployed), AI Solutions",
+      "company": "UBS",
+      "location": "Hyderabad",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2027-01-01T00:00:00+00:00",
+      "first_seen_date": "2027-01-02",
+      "last_seen_date": "2027-01-02"
+    },
+    {
+      "uid": "ubs_7989e479e52ddb2e",
+      "canonical_url": "https://in.linkedin.com/jobs/view/ai-engineer-forward-deployed-ai-solutions-at-ubs-4506786446",
+      "title": "AI Engineer (Forward Deployed), AI Solutions",
+      "company": "UBS",
+      "location": "Pune",
+      "work_mode": "WFO",
+      "source": "LinkedIn Jobs",
+      "match_percentage": 80.0,
+      "posted_at": "2027-01-01T00:00:00+00:00",
+      "first_seen_date": "2027-01-02",
+      "last_seen_date": "2027-01-02"
+    },
     {
       "uid": "exl_2a177f641fbb77a0",
       "canonical_url": "https://in.linkedin.com/jobs/view/gen-ai-engineer-at-exl-4446567914",
@@ -13,7 +78,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-27T00:00:00+00:00",
       "first_seen_date": "2027-01-01",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "infosys_f1ea4683f0c1692f",
@@ -39,7 +104,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-31T11:32:47.120642+00:00",
       "first_seen_date": "2027-01-01",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "tradesmart_fintech_7d32e077e4728b4a",
@@ -52,7 +117,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-31T11:32:47.120642+00:00",
       "first_seen_date": "2027-01-01",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "ust_49a2e60f8b40d8f1",
@@ -208,7 +273,7 @@
       "match_percentage": 97.2,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "infosys_ae1688ea930cb214",
@@ -234,7 +299,7 @@
       "match_percentage": 89.3,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "qloron_c03bfa083a019c9c",
@@ -260,7 +325,7 @@
       "match_percentage": 95.6,
       "posted_at": "2026-12-30T07:59:31.920179+00:00",
       "first_seen_date": "2026-12-30",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "bairesdev_91ce9dba50ae9864",
@@ -286,7 +351,7 @@
       "match_percentage": 74.8,
       "posted_at": "2026-12-28T11:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "infor_0d226d179492e13d",
@@ -325,7 +390,7 @@
       "match_percentage": 94.1,
       "posted_at": "2026-12-29T08:24:23.573780+00:00",
       "first_seen_date": "2026-12-29",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "artech_8775092a71aaebac",
@@ -1300,7 +1365,7 @@
       "match_percentage": 95.7,
       "posted_at": "2026-12-18T09:29:12.748210+00:00",
       "first_seen_date": "2026-12-19",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "confidential_6996316a6ecb68e7",
@@ -1794,7 +1859,7 @@
       "match_percentage": 78.0,
       "posted_at": "2026-12-10T00:00:00+00:00",
       "first_seen_date": "2026-12-15",
-      "last_seen_date": "2026-12-15"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "syneos_health_1dceb06b8f28e14d",
@@ -2223,7 +2288,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-12T00:00:00+00:00",
       "first_seen_date": "2026-12-12",
-      "last_seen_date": "2026-12-12"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "ecolab_fd4c3b2a59d2cfe0",
@@ -2496,7 +2561,7 @@
       "match_percentage": 80.0,
       "posted_at": "2026-12-07T00:00:00+00:00",
       "first_seen_date": "2026-12-09",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "honhr_0886a914e6451fc0",
@@ -3042,7 +3107,7 @@
       "match_percentage": 98.5,
       "posted_at": "2026-12-07T10:55:36.503857+00:00",
       "first_seen_date": "2026-12-07",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "ups_09181554f00b7c44",
@@ -3640,7 +3705,7 @@
       "match_percentage": 98.8,
       "posted_at": "2026-12-02T02:47:40.432945+00:00",
       "first_seen_date": "2026-12-03",
-      "last_seen_date": "2027-01-01"
+      "last_seen_date": "2027-01-02"
     },
     {
       "uid": "lamynaals_d3ff945009d47ac8",
